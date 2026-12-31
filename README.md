@@ -2,9 +2,11 @@ The first reason I made this small website was to combine data from [this Google
 
 ~~I also added additional tools to help me update the registlet list and preview the markdown format live from this small website.~~
 
-Now, I rebuilt this website mainly for coding practice/exercise, and the website is more focused on the registlet list without those two additional tools. When I need those tools for updating the registlet list, I could do it locally by switching to old branch then push the updated list *(`registlet` dir)* into main branch.
+Now, I rebuilt this website mainly for coding practice/exercise, and the website is more focused on the registlet list without those two additional tools.
 
-Also now, there is better place that provide what I need for a quick look at the registlet info, [venenako.app](https://venenako.app/regislets)
+Also now, there is better place that provide what I need for a quick look at the registlet info, [venenako.app](https://venenako.app/regislets).
+
+One more, [Phantom’s Library](https://discord.gg/fnhkyz5B4E) Discord server now has a dedicated channel for registlet (29 Dec 2026).
 
 > [!NOTE]
 > If any of you guys need the `.json` files for some reasons, you could download it [here](./registlet/registlet.json) or fetch from there for something like [static JSON API](https://raw.githubusercontent.com/toramregistlet/toramregistlet.github.io/refs/heads/main/registlet/registlet.json), idk 😅
