@@ -404,7 +404,7 @@
       "name": "Power Wave Modifier",
       "lv": [70, 90, 110, 130, 150],
       "detail": "Modifies the effect of `Power Wave` so that it raises normal attack power by 0% instead of extending the range.\n*The increment depends on the skill level.",
-      "note": "0.5% increase per skill level (Lv1 is 0.5% but rounded down), 0.5% increase per Registlet level (so max 10% with Lv10 on both).",
+      "note": "0.5% increase per skill level (Lv1 is 0.5% but rounded down), 0.5% increase per registlet level (so max 10% with Lv10 on both).",
       "max_lv": 10,
       "rarity": "Uncommon"
     },
@@ -1493,7 +1493,6 @@
       "name": "Magic Vanquisher",
       "lv": [290],
       "detail": "Changes the skill `Vanquisher` from a physical attack to magic attack.",
-      "note": "Let's wait someone test it for the magic mechanics.",
       "max_lv": 1,
       "rarity": null
     },
@@ -1519,7 +1518,7 @@
       "id": 162,
       "name": "Fast Eater",
       "lv": [290],
-      "detail": "Reduces item cooldown by 1 second per level(?) after [Item Disabled] is removed.",
+      "detail": "Reduces item cooldown by 1 second per level after [Item Disabled] is removed.",
       "note": "[Item Disabled] is ailment that enemy inflicted to player, like boss Rondine's shark.",
       "max_lv": 5,
       "rarity": null
@@ -1528,7 +1527,7 @@
       "id": 163,
       "name": "Anti-Slip",
       "lv": [290],
-      "detail": "Shortens [Knock Back] distance by 1 meter per level(?).",
+      "detail": "Shortens [Knock Back] distance by 1 meter per level.",
       "note": null,
       "max_lv": 3,
       "rarity": null
